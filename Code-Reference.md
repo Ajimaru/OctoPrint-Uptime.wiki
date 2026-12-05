@@ -1,7 +1,7 @@
 # Code Reference
 
 > [!NOTE]
-> Generated from the Python docstrings and JSDoc comments at commit [`0fe124b`](https://github.com/Ajimaru/OctoPrint-Uptime/commit/0fe124b4c42851822d78a4b91c3f5d51cb6eff93)
+> Generated from the Python docstrings and JSDoc comments at commit [`497047a`](https://github.com/Ajimaru/OctoPrint-Uptime/commit/497047aaaaa3e8da82b9e5f47141d383fd70d084)
 > on every wiki sync. Edit the source code, not this page.
 
 **Python:** [`octoprint_uptime`](#octoprint_uptime) · [`octoprint_uptime.plugin`](#octoprint_uptimeplugin)
@@ -391,7 +391,7 @@ Check that a setting value is an integer within a range.
 - `rawValue` (any): Value from the settings form.
 - `min` (number): Smallest allowed value.
 - `max` (number): Largest allowed value.
-- `message` (string): Error text, localized before it is returned.
+- `message` (string): Localized error text.
 
 **Returns (string|boolean):** The error text, or false when the value is valid.
 

@@ -6,7 +6,9 @@ Uptime adds one entry to OctoPrint's navbar: how long the host system has been r
 how long OctoPrint itself has been running. Hovering it shows the start date and time of
 both. Settings are described on the [Configuration](Configuration) page.
 
-<img src="https://raw.githubusercontent.com/Ajimaru/OctoPrint-Uptime/0fe124b4c42851822d78a4b91c3f5d51cb6eff93/assets/img/navbar.png" width="446" alt="Uptime in the OctoPrint navbar">
+The interface follows OctoPrint's language setting; English and German are included.
+
+<img src="https://raw.githubusercontent.com/Ajimaru/OctoPrint-Uptime/497047aaaaa3e8da82b9e5f47141d383fd70d084/assets/img/navbar.png" width="446" alt="Uptime in the OctoPrint navbar">
 
 ## How it works
 
