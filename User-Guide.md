@@ -8,7 +8,7 @@ both. Settings are described on the [Configuration](Configuration) page.
 
 The interface follows OctoPrint's language setting; English and German are included.
 
-<img src="https://raw.githubusercontent.com/Ajimaru/OctoPrint-Uptime/497047aaaaa3e8da82b9e5f47141d383fd70d084/assets/img/navbar.png" width="446" alt="Uptime in the OctoPrint navbar">
+<img src="https://raw.githubusercontent.com/Ajimaru/OctoPrint-Uptime/19191acdced456dd68e72e398fb783c7d5504216/assets/img/navbar.png" width="446" alt="Uptime in the OctoPrint navbar">
 
 ## How it works
 

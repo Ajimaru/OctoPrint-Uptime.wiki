@@ -1,7 +1,7 @@
 # Code Reference
 
 > [!NOTE]
-> Generated from the Python docstrings and JSDoc comments at commit [`497047a`](https://github.com/Ajimaru/OctoPrint-Uptime/commit/497047aaaaa3e8da82b9e5f47141d383fd70d084)
+> Generated from the Python docstrings and JSDoc comments at commit [`19191ac`](https://github.com/Ajimaru/OctoPrint-Uptime/commit/19191acdced456dd68e72e398fb783c7d5504216)
 > on every wiki sync. Edit the source code, not this page.
 
 **Python:** [`octoprint_uptime`](#octoprint_uptime) · [`octoprint_uptime.plugin`](#octoprint_uptimeplugin)
