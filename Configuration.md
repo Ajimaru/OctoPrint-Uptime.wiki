@@ -5,7 +5,7 @@
 The settings are under **OctoPrint Settings → Uptime** and take effect after saving; the
 navbar picks them up on its next poll, without a page reload.
 
-<img src="https://raw.githubusercontent.com/Ajimaru/OctoPrint-Uptime/e8d8642faa68fc01e145ea45782ee9be68ca69e0/assets/img/settings.png" width="640" alt="Uptime settings">
+<img src="https://raw.githubusercontent.com/Ajimaru/OctoPrint-Uptime/7615257e20d3e9bda7f4b089ca09110c1c7f4df5/assets/img/settings.png" width="640" alt="Uptime settings">
 
 ## Settings
 

@@ -1,7 +1,7 @@
 # Code Reference
 
 > [!NOTE]
-> Generated from the Python docstrings and JSDoc comments at commit [`e8d8642`](https://github.com/Ajimaru/OctoPrint-Uptime/commit/e8d8642faa68fc01e145ea45782ee9be68ca69e0)
+> Generated from the Python docstrings and JSDoc comments at commit [`7615257`](https://github.com/Ajimaru/OctoPrint-Uptime/commit/7615257e20d3e9bda7f4b089ca09110c1c7f4df5)
 > on every wiki sync. Edit the source code, not this page.
 
 **Python:** [`octoprint_uptime`](#octoprint_uptime) · [`octoprint_uptime.plugin`](#octoprint_uptimeplugin)
@@ -195,7 +195,7 @@ Displays the system uptime in the navbar and keeps it updated via polling.
 - `parameters` (Array): ViewModel parameters (expects `settingsViewModel`).
 
 <details>
-<summary>Members (25)</summary>
+<summary>Members (26)</summary>
 
 const **`settingsVM`**
 
@@ -262,6 +262,13 @@ instead of being shown side-by-side.
 Get the configured display format (fallback to "full").
 
 **Returns (string):** one of "full", "dhm", "dh", or "d"
+
+**`fetchUptime()`**
+
+Placeholder for the uptime fetcher; replaced by the real implementation below
+before the first poll runs.
+
+**Returns (boolean):** always false
 
 **`scheduleNext(intervalSeconds = DEFAULT_POLL)`**
 
