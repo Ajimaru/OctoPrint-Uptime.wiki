@@ -1,12 +1,12 @@
 # Code Reference
 
 > [!NOTE]
-> Generated from the Python docstrings and JSDoc comments at commit [`7615257`](https://github.com/Ajimaru/OctoPrint-Uptime/commit/7615257e20d3e9bda7f4b089ca09110c1c7f4df5)
+> Generated from the Python docstrings and JSDoc comments at commit [`90b1055`](https://github.com/Ajimaru/OctoPrint-Uptime/commit/90b1055c480b704b89ecd12eebd4844ccffd767d)
 > on every wiki sync. Edit the source code, not this page.
 
 **Python:** [`octoprint_uptime`](#octoprint_uptime) · [`octoprint_uptime.plugin`](#octoprint_uptimeplugin)
 
-**JavaScript:** [`octoprint_uptime/static/js/uptime.js`](#octoprint_uptimestaticjsuptimejs)
+**JavaScript:** [`octoprint_uptime/static/js/settings_help.js`](#octoprint_uptimestaticjssettings_helpjs) · [`octoprint_uptime/static/js/uptime.js`](#octoprint_uptimestaticjsuptimejs)
 
 ## Python
 
@@ -39,7 +39,7 @@ Uses lazy imports for OctoPrint/Flask integration points so the module
 can be imported in environments where OctoPrint is not installed.
 
 <details>
-<summary>Methods (10)</summary>
+<summary>Methods (11)</summary>
 
 **`__init__(*args: object, **kwargs: object) -> None`**
 
@@ -73,6 +73,12 @@ Return the plugin's static asset files.
 Return template configurations for the navbar and settings panes.
 
 **Returns:** A list of template configuration dictionaries.
+
+**`get_template_vars() -> dict[str, Any]`**
+
+Expose the plugin version to the settings header.
+
+**Returns:** Template variables; OctoPrint prefixes them with ``plugin_&lt;id&gt;_``.
 
 **`is_template_autoescaped() -> bool`**
 
@@ -164,6 +170,46 @@ Format a duration as whole days.
 </details>
 
 ## JavaScript
+
+### `octoprint_uptime/static/js/settings_help.js`
+
+"?" help icons in the settings. This file and css/settings_help.css are the same in
+all of Ajimaru's plugins except for the prefix, which keeps plugins with different
+versions of it from getting in each other's way. The icons come from the help()
+macro at the top of the settings template.
+
+<details>
+<summary>Members (4)</summary>
+
+**`getBubble()`**
+
+Return the bubble that shows the help text, creating it on first use. It sits in
+the body, so neither the dialog's scroll area nor a dimmed section affects it.
+
+**Returns (HTMLElement):** The bubble.
+
+**`placeBubble(icon)`**
+
+Place the bubble above an icon, or below it without enough room above, and keep it
+inside the window.
+
+**Parameters**
+
+- `icon` (HTMLElement): The icon whose help is shown.
+
+**`hideHelp()`**
+
+Hide the bubble.
+
+**`showHelp(icon)`**
+
+Show the help text of an icon.
+
+**Parameters**
+
+- `icon` (HTMLElement): The hovered, focused or tapped icon.
+
+</details>
 
 ### `octoprint_uptime/static/js/uptime.js`
 
